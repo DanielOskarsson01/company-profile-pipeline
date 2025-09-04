@@ -1,0 +1,32 @@
+{
+  "name": "company-profile-pipeline",
+  "version": "1.0.0",
+  "description": "Automated company profile creation for OnlyiGaming",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "test-connection": "node scripts/test-connection.js",
+    "setup-db": "node scripts/setup-database.js",
+    "step1": "node src/pipeline.js step1",
+    "step2": "node src/pipeline.js step2",
+    "pipeline": "node src/pipeline.js pipeline",
+    "test": "npm run test-connection",
+    "dev": "node src/pipeline.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "csv-parse": "^5.5.2",
+    "cheerio": "^1.0.0-rc.12",
+    "playwright": "^1.40.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielOskarsson01/company-profile-pipeline.git"
+  },
+  "keywords": ["automation", "content", "scraping", "iGaming"],
+  "author": "Daniel Oskarsson",
+  "license": "MIT"
+}
